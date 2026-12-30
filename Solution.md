@@ -53,6 +53,7 @@ Since no password is required, the hidden data will be extracted successfully. T
 Save these keys as they are required to configure AWS CLI.
 
 <img width="335" height="79" alt="image" src="https://github.com/user-attachments/assets/b6ad1807-c8e9-4cc5-bc61-f3d41e18617f" />
+
 <img width="564" height="262" alt="image" src="https://github.com/user-attachments/assets/764c8f5e-009e-4bcd-9916-24c6ca2b50bd" />
 
 
